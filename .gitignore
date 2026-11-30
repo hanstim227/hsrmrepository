@@ -1,0 +1,30 @@
+# 构建 / IDE 产物
+build/
+out/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.slnx
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# 程序每次运行都会重新生成的调试输出
+output/
+
+# 提交用的打包压缩包（不放进版本库）
+*.zip
+
+# 系统 / 编辑器
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

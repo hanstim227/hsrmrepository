@@ -20,8 +20,8 @@ find_package(OpenCV REQUIRED)
 # main.cpp    命令行入口、读图、保存结果、终端输出
 # detect.cpp  颜色分割、灯条候选、灯条配对、四角点
 add_executable(ArmorDetect
-    main.cpp
-    detect.cpp
+    src/main.cpp
+    src/detect.cpp
 )
 
 target_include_directories(ArmorDetect PRIVATE ${OpenCV_INCLUDE_DIRS})
