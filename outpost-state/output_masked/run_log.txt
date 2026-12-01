@@ -1,0 +1,16 @@
+video=C:/Users/lenovo/Downloads/outpost.avi
+fps_used=119.997728
+frames_meta=4210
+frames_decoded=4210
+屏蔽区间: frame_id in [1200, 1260)
+mapping_rmse_A=0.074867
+mapping_rmse_B=0.087227
+mapping_obs_A=95
+mapping_obs_B=95
+selected_delta_minus=2.094395
+selected_delta_plus=-2.094395
+final_segment_id=0
+final_model_C=0.183473,0.357982,3.026523
+final_model_a=0.012257,-0.991614,-0.128649
+final_model_omega=-2.526406
+elapsed_s=80.2

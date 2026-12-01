@@ -1,0 +1,38 @@
+# 构建 / IDE 产物
+build/
+out/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.slnx
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# 视频素材（15 MB，按 README 说明自行放入，不入库）
+*.avi
+*.mp4
+
+# 提交用的打包压缩包（不放进版本库）
+*.zip
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统 / 编辑器
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 注意：output_normal/ output_masked/ output/ 是题目要求提交的运行输出，
+# 故意入库，不要加进忽略列表。
