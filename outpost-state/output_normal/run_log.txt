@@ -1,0 +1,15 @@
+video=C:/Users/lenovo/Downloads/outpost.avi
+fps_used=119.997728
+frames_meta=4210
+frames_decoded=4210
+mapping_rmse_A=0.074867
+mapping_rmse_B=0.087227
+mapping_obs_A=95
+mapping_obs_B=95
+selected_delta_minus=2.094395
+selected_delta_plus=-2.094395
+final_segment_id=0
+final_model_C=0.198832,0.360271,3.031694
+final_model_a=-0.005271,-0.991775,-0.127881
+final_model_omega=-2.524044
+elapsed_s=70.1

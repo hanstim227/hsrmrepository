@@ -1,0 +1,8 @@
+filter test metrics
+stable1_mae_raw=0.013498
+stable1_mae_filtered=0.006716
+stable2_mae_raw=0.013498
+stable2_mae_filtered=0.005889
+outlier_err_raw=0.400000
+outlier_err_filtered=0.008626
+step_delay_s=0.19 s
